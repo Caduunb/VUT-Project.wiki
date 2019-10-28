@@ -12,4 +12,4 @@ You have to change the [model script's](https://github.com/Caduunb/VUT-Project/b
 
 ## Use Tensorboard to visualize 
 
-If you used pip to tensorflow on your computer, you will already have TensorBoard installed.
+If you've installed tensorflow using "pip install --upgrade tensorflow" on your computer, you'll have TensorBoard installed already.
